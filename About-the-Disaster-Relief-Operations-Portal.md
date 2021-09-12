@@ -4,5 +4,5 @@ It is an application which aims to help civil society, private groups, and indiv
 
 # Who can take part in it?
 
-This project is initiated by the [Computer Professionals Union(CPU)](https://cp-union.com/) as part of its ICT Brigade Project. Anyone can take part in it. In fact, the team is composed of volunteers who want to share their time in knowledge for this initiative.
+This project is initiated by the [Computer Professionals Union(CPU)](https://cp-union.com/) as part of its ICT Brigade Project. Anyone can take part in it. In fact, the team is composed of volunteers who want to share their time and knowledge for this initiative.
  
